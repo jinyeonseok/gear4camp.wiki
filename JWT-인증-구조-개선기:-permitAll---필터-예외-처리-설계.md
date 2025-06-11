@@ -58,7 +58,7 @@ if (EXCLUDE_URLS.stream().anyMatch(uri::startsWith)) {
 
 - 예외 경로를 별도 리스트로 관리함으로써 유지보수가 쉬워지고, 필터 책임이 명확해진다.
 
-## ✅ permitAll만 사용했던 설정보다 더 나은 이유
+## permitAll만 사용했던 설정보다 더 나은 이유
 
 | 항목 | 장점 |
 |------|------|
@@ -67,7 +67,7 @@ if (EXCLUDE_URLS.stream().anyMatch(uri::startsWith)) {
 | 역할 분리 | Security는 인가, Filter는 인증 → 단일 책임 원칙(SRP)에 맞음 |
 | 유지보수 쉬움 | Swagger, Health Check 등 예외 경로 추가 시 List에만 추가하면 됨 |
 
-## ✅ permitAll만 사용했던 설정보다 더 나은 이유 비교
+## permitAll만 사용했던 설정보다 더 나은 이유 비교
 
 | 기준 | 기존 방식 (permitAll만 사용) | 개선 방식 (Filter + permitAll 병행) |
 |------|------------------------------|------------------------------------|
